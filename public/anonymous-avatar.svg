@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <title>Анонимный пользователь</title>
+  <circle cx="32" cy="32" r="26" stroke="#B6BDC5" stroke-width="3.5" />
+  <circle cx="32" cy="25" r="10.5" fill="#B6BDC5" />
+  <path d="M10.5 47.5C13.5 39.5 21.5 38.5 32 38.5C42.5 38.5 50.5 39.5 53.5 47.5C48.7 54.2 40.9 58 32 58C23.1 58 15.3 54.2 10.5 47.5Z" fill="#B6BDC5" />
+</svg>

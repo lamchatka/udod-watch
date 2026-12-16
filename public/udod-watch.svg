@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="56" viewBox="0 0 252 56" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">udod.watch</title>
+  <circle cx="28" cy="28" r="26.75" fill="#1c202a" stroke="#42454e" stroke-width="2.5"/>
+  <path d="M18 17v12a10 10 0 0 0 20 0V17" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+  <text x="71" y="40" fill="#b5bbc3" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" textLength="179" lengthAdjust="spacingAndGlyphs">udod.watch</text>
+</svg>
